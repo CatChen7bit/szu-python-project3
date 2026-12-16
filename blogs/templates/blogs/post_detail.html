@@ -1,0 +1,18 @@
+{% extends 'blogs/base.html' %}
+
+{% block title %}{{ post.title }} · Blog{% endblock %}
+
+{% block content %}
+<article class="card">
+  <h1>{{ post.title }}</h1>
+  <p class="meta">by {{ post.author.username }} · {{ post.date_added|date:"Y-m-d H:i" }}</p>
+  <div class="post-text">{{ post.text|linebreaks }}</div>
+</article>
+
+<p>
+  <a href="{% url 'blogs:post_list' %}">← Back to all posts</a>
+  {% if user == post.author %}
+    · <a href="{% url 'blogs:post_edit' post.pk %}">Edit this post</a>
+  {% endif %}
+</p>
+{% endblock %}

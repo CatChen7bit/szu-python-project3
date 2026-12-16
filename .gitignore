@@ -1,0 +1,21 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# ===== IDE / OS =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== 本地依赖与课程临时文件 =====
+pylibs/
+_tmp/
+
+# ===== 报告（含个人信息，只在畅课提交） =====
+report/
+report_latex/
+*.zip
